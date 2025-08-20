@@ -89,4 +89,5 @@ api.add_resource(WorkoutResource, "/workouts/<int:id>", endpoint="workout")
 api.add_resource(WorkoutSummaryResource, "/summary", endpoint="summary")
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
+
